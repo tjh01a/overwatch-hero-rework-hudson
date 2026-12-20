@@ -8,6 +8,8 @@
 
 ![Cover: Overwatch Hero Rework Plan · Hudson](images/cover.png)
 
+> 🔗 Other heroes in this series: [Roadhog](https://github.com/tjh01a/overwatch-hero-rework-roadhog)
+
 ---
 
 ## 1. Rework Proposal (with Demo Images and Video)

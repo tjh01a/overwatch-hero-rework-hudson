@@ -8,6 +8,8 @@
 
 ![封面：守望先锋英雄重做计划 · 哈德逊](images/cover.png)
 
+> 🔗 同系列其他英雄重做方案：[路霸（Roadhog）](https://github.com/tjh01a/overwatch-hero-rework-roadhog)
+
 ---
 
 ## 1. 重做方案（含演示图与视频）
