@@ -8,7 +8,7 @@
 
 ![Cover: Overwatch Hero Rework Plan · Hudson](images/cover.png)
 
-> 🔗 Other heroes in this series: [Roadhog](https://github.com/tjh01a/overwatch-hero-rework-roadhog)
+> 🔗 Other heroes in this series: [Roadhog](https://github.com/tjh01a/overwatch-hero-rework-roadhog), [D.Mon](https://github.com/tjh01a/overwatch-hero-rework-dmon)
 
 ---
 
